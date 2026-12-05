@@ -1,5 +1,0 @@
-﻿{
-  "Description": "Fichier de vérification de la propriété du domaine pour Microsoft 365 : placer dans la racine du site web",
-  "Domain": "methoden.ca",
-  "Id": "e50f3021-4190-4bcc-bfb8-a9e83064b2af"
-}
